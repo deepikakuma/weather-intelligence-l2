@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence SPA",
+  "description": "A responsive, modern weather dashboard that provides real-time conditions, a 7-day forecast, and contextual business planning recommendations based on geolocated weather data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
